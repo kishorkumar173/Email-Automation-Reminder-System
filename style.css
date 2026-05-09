@@ -1,0 +1,21 @@
+.main {
+    background-color: #0e1117;
+    color: white;
+}
+
+.stApp {
+    background-color: #0e1117;
+}
+
+.css-1d391kg {
+    background-color: #111827;
+}
+
+.card {
+    background: #1f2937;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+}
