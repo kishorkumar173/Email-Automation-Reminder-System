@@ -60,13 +60,63 @@ venv\Scripts\activate
 pip install -r requirements.txt
 ▶️ Run Application
 streamlit run app.py
-🔐 Gmail App Password Setup
-Enable 2-Step Verification in Google Account.
-Open Google App Passwords.
-Generate a new App Password.
-Use generated password inside application.
+# 🔐 How to Generate Google App Password
 
-⚠️ Never use your normal Gmail password.
+To use this application, you must generate a Google App Password for your Gmail account.
+
+---
+
+## Step 1 — Enable 2-Step Verification
+
+Open Google Security Settings:
+
+https://myaccount.google.com/security
+
+Turn ON:
+
+- 2-Step Verification
+
+---
+
+## Step 2 — Open App Passwords
+
+Open:
+
+https://myaccount.google.com/apppasswords
+
+---
+
+## Step 3 — Create App Password
+
+In **App name**, type:
+
+```text
+Streamlit
+
+Click:
+
+Create
+Step 4 — Copy Generated Password
+
+Google will generate a 16-digit password like:
+
+abcd efgh ijkl mnop
+
+Use it inside the application like this:
+
+abcdefghijklmnop
+
+⚠️ Remove spaces
+⚠️ Do NOT use your normal Gmail password
+
+Step 5 — Use Credentials in Application
+
+Enter:
+
+Your Gmail Address
+Generated App Password
+
+Now you can successfully send emails using the application 🚀
 
 📊 Dashboard Modules
 📧 Send Email
@@ -90,6 +140,8 @@ Railway
 📸 Screenshots
 
 Add your project screenshots here.
+
+
 
 📌 Future Improvements
 User Authentication
